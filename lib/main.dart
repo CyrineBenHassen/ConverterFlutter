@@ -27,9 +27,9 @@ class _CurrencyConverterState extends State<CurrencyConverter> {
   String _selectedConversion = 'DinarToEuro';
   String _result = '';
 
-  // Taux de change
-  double _dinarToEuro = 0.00029;
-  double _euroToDinar = 3400;
+  // Taux de change réels (Septembre 2025)
+  double _dinarToEuro = 0.293; // 1 TND = 0.293 EUR
+  double _euroToDinar = 3.41;  // 1 EUR = 3.41 TND
 
   void _convertCurrency() {
     double amount = double.tryParse(_amountController.text) ?? 0;
